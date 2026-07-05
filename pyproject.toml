@@ -1,0 +1,26 @@
+[project]
+name = "AgenticParser"
+version = "0.1.0"
+description = "Memory-enhanced document parsing framework."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+  { name = "AgenticParser Maintainers" }
+]
+dependencies = []
+
+[project.optional-dependencies]
+pdf = ["PyMuPDF>=1.24"]
+
+[project.scripts]
+agentic-parser = "agentic_parser.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"

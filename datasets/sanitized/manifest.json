@@ -1,0 +1,17 @@
+{
+  "description": "Synthetic, sanitized examples generated locally.",
+  "examples": [
+    {
+      "format": "md",
+      "path": "datasets/sanitized/sample_contract.md"
+    },
+    {
+      "format": "pdf",
+      "path": "datasets/sanitized/sample_spec.pdf"
+    },
+    {
+      "format": "docx",
+      "path": "datasets/sanitized/sample_notes.docx"
+    }
+  ]
+}
